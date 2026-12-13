@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Mansoor Furniture Udyog | Saharsa, Bihar</title>
+  <meta name="description" content="Mansoor Furniture Udyog - Double Beds, Sofa Sets, Dining Tables, Showcase & Dressing in Saharsa, Bihar." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    :root {
+      --bg-dark: #090806;
+      --bg-card: #13100b;
+      --gold-light: #ffe28a;
+      --gold-main: #f3c14b;
+      --gold-deep: #c58f24;
+      --gold-gradient: linear-gradient(135deg, #ffe28a 0%, #f3c14b 45%, #c58f24 100%);
+      --gold-border: rgba(243, 193, 75, 0.35);
+      --text-white: #ffffff;
+      --text-muted: #b8b0a2;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-white);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
+
+    .font-royal { font-family: 'Cinzel', serif; }
+
+    .gold-text {
+      background: var(--gold-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* ================= NAVBAR ================= */
+    .nav-wrap {
+      position: sticky;
+      top: 10px;
+      z-index: 100;
+      padding: 0 12px;
+    }
+
+    .navbar {
+      max-width: 1240px;
+      margin: 0 auto;
+      background: rgba(12, 10, 8, 0.94);
+      backdrop-filter: blur(14px);
+      border: 1.5px solid var(--gold-border);
+      border-radius: 50px;
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.75);
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 34px;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-family: 'Cinzel', serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: #fff;
+      line-height: 1.05;
+      display: block;
+    }
+
+    .brand-sub {
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      font-size: 0.62rem;
+      color: var(--gold-main);
+      letter-spacing: 1.2px;
+      display: block;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #e8e1d5;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover { color: var(--gold-main); }
+
+    .nav-home-pill {
+      background: var(--gold-gradient);
+      color: #110c04 !important;
+      padding: 7px 16px;
+      border-radius: 30px;
+      font-weight: 700 !important;
+    }
+
+    .icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--gold-border);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .cart-badge {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      background: var(--gold-gradient);
+      color: #000;
+      font-size: 0.68rem;
+      font-weight: 800;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .nav-links { display: flex; }
+      .brand-title { font-size: 1.2rem; }
+    }
+
+    /* ================= E-COMMERCE SEARCH BAR ================= */
+    .search-strip {
+      max-width: 1240px;
+      margin: 14px auto 0;
+      padding: 0 12px;
+    }
+
+    .search-shell {
+      background: var(--bg-card);
+      border: 1.5px solid var(--gold-border);
+      border-radius: 50px;
+      padding: 6px 8px 6px 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .search-shell:focus-within {
+      border-color: var(--gold-main);
+      box-shadow: 0 0 0 2px rgba(243, 193, 75, 0.14);
+    }
+
+    .search-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.94rem;
+      outline: none;
+      min-width: 0;
+    }
+
+    .search-input::placeholder { color: var(--text-muted); }
+
+    .search-clear-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: #ddd;
+      padding: 7px 14px;
+      border-radius: 30px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+    }
+
+    .search-clear-btn.visible { display: inline-block; }
+
+    /* ================= HERO ================= */
+    .hero {
+      max-width: 1240px;
+      margin: 14px auto 0;
+      padding: 0 12px;
+    }
+
+    .hero-card {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid var(--gold-border);
+      background: #0e0b08;
+      min-height: 410px;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.55;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(9, 8, 6, 0.95) 0%, rgba(9, 8, 6, 0.78) 55%, rgba(9, 8, 6, 0.45) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 34px 22px;
+      max-width: 640px;
+    }
+
+    .hero-kicker {
+      font-size: 0.75rem;
+      letter-spacing: 2.8px;
+      text-transform: uppercase;
+      color: var(--gold-main);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .hero-title-main {
+      font-family: 'Cinzel', serif;
+      font-weight: 900;
+      font-size: clamp(2.3rem, 7.2vw, 4.1rem);
+      line-height: 1;
+      color: #fff;
+    }
+
+    .hero-title-sub {
+      font-family: 'Cinzel', serif;
+      font-weight: 800;
+      font-size: clamp(1.3rem, 4vw, 2.2rem);
+      margin-top: 4px;
+      background: var(--gold-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-tagline {
+      margin-top: 10px;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(1rem, 3vw, 1.3rem);
+      color: #f4eee4;
+    }
+
+    .hero-btn-row {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-gold-pill {
+      background: var(--gold-gradient);
+      color: #110c04;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 12px 22px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+
+    .btn-dark-pill {
+      background: rgba(18, 15, 10, 0.88);
+      color: var(--gold-light);
+      border: 1px solid var(--gold-border);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 12px 20px;
+      border-radius: 50px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+
+    /* ================= 5 CATEGORIES ================= */
+    .section-wrap {
+      max-width: 1240px;
+      margin: 38px auto 0;
+      padding: 0 12px;
+    }
+
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .cat-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (min-width: 1000px) {
+      .cat-grid { grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    }
+
+    .cat-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--gold-border);
+      border-radius: 16px;
+      padding: 9px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .cat-card:hover {
+      border-color: var(--gold-main);
+      transform: translateY(-4px);
+      background: #1d170e;
+      box-shadow: 0 12px 26px rgba(243, 193, 75, 0.16);
+    }
+
+    .cat-img-box {
+      height: 112px;
+      border-radius: 11px;
+      overflow: hidden;
+      position: relative;
+      background: #0d0b08;
+    }
+
+    .cat-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .cat-count {
+      position: absolute;
+      bottom: 6px;
+      right: 6px;
+      background: rgba(9, 8, 6, 0.88);
+      border: 1px solid var(--gold-main);
+      color: var(--gold-light);
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 10px;
+    }
+
+    .cat-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 9px;
+      padding: 0 3px;
+    }
+
+    .cat-name {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #fff;
+    }
+
+    .cat-arrow {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--gold-gradient);
+      color: #000;
+      display: grid;
+      place-items: center;
+    }
+
+    /* ================= FULL DEDICATED CATEGORY PAGE VIEW ================= */
+    #categoryPageView {
+      display: none;
+    }
+
+    .cat-page-banner {
+      background: linear-gradient(135deg, #1a150c 0%, #0d0b08 100%);
+      border: 1.5px solid var(--gold-main);
+      border-radius: 22px;
+      padding: 22px 20px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .cat-page-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+      font-size: 0.82rem;
+      color: var(--gold-light);
+    }
+
+    .cat-page-meta span {
+      background: rgba(243, 193, 75, 0.1);
+      border: 1px solid rgba(243, 193, 75, 0.28);
+      padding: 4px 10px;
+      border-radius: 20px;
+    }
+
+    .cat-switch-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 18px;
+    }
+
+    .switch-pill {
+      padding: 8px 15px;
+      border-radius: 25px;
+      border: 1px solid var(--gold-border);
+      background: var(--bg-card);
+      color: #e6dfd3;
+      font-size: 0.82rem;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .switch-pill.active {
+      background: var(--gold-gradient);
+      color: #110c04;
+      border-color: transparent;
+      font-weight: 800;
+    }
+
+    /* ================= PRODUCTS GRID ================= */
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.45rem, 4vw, 2.1rem);
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 600px) {
+      .products-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 1000px) {
+      .products-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(243, 193, 75, 0.24);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .prod-img-wrap {
+      height: 205px;
+      overflow: hidden;
+      background: #0d0b08;
+    }
+
+    .prod-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .prod-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .prod-cat {
+      font-size: 0.72rem;
+      color: var(--gold-main);
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .prod-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #fff;
+      margin: 4px 0 6px;
+    }
+
+    .prod-desc {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      flex: 1;
+    }
+
+    .prod-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      gap: 8px;
+    }
+
+    .prod-price {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--gold-light);
+    }
+
+    .prod-actions {
+      display: flex;
+      gap: 6px;
+    }
+
+    .btn-add {
+      background: rgba(243, 193, 75, 0.15);
+      border: 1px solid var(--gold-main);
+      color: var(--gold-light);
+      padding: 8px 11px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-buy {
+      background: #1fa855;
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* ================= LEFT-TO-RIGHT PRODUCTS FEED ================= */
+    .feed-strip {
+      display: flex;
+      flex-direction: row;
+      gap: 12px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      scroll-snap-type: x proximity;
+      scrollbar-width: thin;
+      scrollbar-color: var(--gold-main) #13100b;
+    }
+
+    .feed-rect {
+      position: relative;
+      flex: 0 0 156px;
+      height: 242px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1.5px solid var(--gold-border);
+      background: var(--bg-card);
+      scroll-snap-align: start;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    @media (min-width: 768px) {
+      .feed-rect {
+        flex: 0 0 184px;
+        height: 268px;
+      }
+    }
+
+    .feed-rect:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold-main);
+    }
+
+    .feed-rect img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .feed-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(9, 8, 6, 0.05) 35%, rgba(9, 8, 6, 0.94) 100%);
+    }
+
+    .feed-info {
+      position: relative;
+      z-index: 2;
+      padding: 11px;
+    }
+
+    .feed-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.25;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .feed-price {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      margin-top: 4px;
+    }
+
+    /* ================= ADDRESS, CALL, GOOGLE BUSINESS & INSTAGRAM ================= */
+    .contact-panel {
+      background: var(--bg-card);
+      border: 1.5px solid var(--gold-border);
+      border-radius: 20px;
+      padding: 22px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 820px) {
+      .contact-panel {
+        grid-template-columns: 1.25fr 0.75fr;
+        align-items: center;
+      }
+    }
+
+    .action-links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .link-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 16px;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid var(--gold-border);
+      background: #0d0b08;
+      color: #fff;
+    }
+
+    .link-pill-btn.call {
+      background: var(--gold-gradient);
+      color: #110c04;
+      border-color: transparent;
+    }
+
+    .link-pill-btn.wa {
+      background: #1fa855;
+      color: #fff;
+      border-color: transparent;
+    }
+
+    /* ================= FOOTER ================= */
+    footer {
+      margin-top: 48px;
+      border-top: 1px solid var(--gold-border);
+      background: #060504;
+      padding: 32px 14px 88px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    .footer-socials {
+      margin-top: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-socials a {
+      color: var(--gold-light);
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .admin-btn {
+      margin-top: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(243, 193, 75, 0.1);
+      border: 1px solid var(--gold-border);
+      color: var(--gold-light);
+      padding: 9px 18px;
+      border-radius: 25px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* ================= MOBILE BOTTOM BAR & MODALS ================= */
+    .mobile-bar {
+      position: fixed;
+      bottom: 10px;
+      left: 12px;
+      right: 12px;
+      z-index: 95;
+      background: rgba(14, 11, 8, 0.95);
+      backdrop-filter: blur(14px);
+      border: 1.5px solid var(--gold-main);
+      border-radius: 50px;
+      padding: 8px 14px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .mobile-bar { display: none; }
+      footer { padding-bottom: 34px; }
+    }
+
+    .m-btn {
+      background: none;
+      border: none;
+      color: #e8e1d5;
+      text-decoration: none;
+      font-size: 0.72rem;
+      font-weight: 600;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      cursor: pointer;
+    }
+
+    .m-btn.primary {
+      background: var(--gold-gradient);
+      color: #110c04;
+      padding: 7px 14px;
+      border-radius: 25px;
+      flex-direction: row;
+      gap: 5px;
+      font-weight: 800;
+    }
+
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.84);
+      backdrop-filter: blur(6px);
+      z-index: 200;
+      display: none;
+      padding: 36px 12px 24px;
+      justify-content: center;
+      align-items: flex-start;
+      overflow-y: auto;
+    }
+
+    .modal-bg.open { display: flex; }
+
+    .modal-card {
+      width: 100%;
+      max-width: 560px;
+      background: #14110c;
+      border: 1.5px solid var(--gold-main);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    /* Clean White Admin Login Card (No BG Logo) */
+    .login-card-white {
+      width: 100%;
+      max-width: 400px;
+      background: #ffffff;
+      color: #1c1917;
+      border-radius: 18px;
+      padding: 26px 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+    }
+
+    .login-label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #292524;
+      margin-bottom: 5px;
+    }
+
+    .login-input {
+      width: 100%;
+      background: #ffffff;
+      border: 1px solid #d6d3d1;
+      border-radius: 10px;
+      padding: 11px 13px;
+      color: #1c1917;
+      font-family: inherit;
+      font-size: 0.92rem;
+      margin-bottom: 14px;
+      outline: none;
+    }
+
+    .login-input:focus {
+      border-color: #991b1b;
+    }
+
+    .login-submit-btn {
+      width: 100%;
+      background: #991b1b;
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 12px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .login-back-btn {
+      width: 100%;
+      background: none;
+      border: none;
+      color: #57534e;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-top: 14px;
+      cursor: pointer;
+    }
+
+    .form-input {
+      width: 100%;
+      background: #090806;
+      border: 1px solid rgba(243, 193, 75, 0.3);
+      border-radius: 11px;
+      padding: 11px 13px;
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+      outline: none;
+    }
+
+    .admin-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: #0b0906;
+      border: 1px solid rgba(243, 193, 75, 0.22);
+      border-radius: 11px;
+      padding: 8px 10px;
+    }
+
+    .mini-btn {
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--gold-border);
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <div class="nav-wrap">
+    <nav class="navbar">
+      <a href="#home" class="brand-logo" onclick="returnToHomePage()">
+        <svg class="brand-icon" viewBox="0 0 80 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 34L40 8L72 34" stroke="url(#goldGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M18 30L40 13L62 30" stroke="#ffe28a" stroke-width="2" stroke-linecap="round"/>
+          <rect x="33" y="23" width="6" height="6" fill="#f3c14b"/>
+          <rect x="41" y="23" width="6" height="6" fill="#f3c14b"/>
+          <rect x="33" y="31" width="6" height="6" fill="#f3c14b"/>
+          <rect x="41" y="31" width="6" height="6" fill="#f3c14b"/>
+          <path d="M6 46C26 39 54 39 74 47C55 44 27 45 6 46Z" fill="url(#goldGrad)"/>
+          <defs>
+            <linearGradient id="goldGrad" x1="6" y1="8" x2="74" y2="47" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#ffe28a"/>
+              <stop offset="0.5" stop-color="#f3c14b"/>
+              <stop offset="1" stop-color="#c58f24"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div>
+          <span class="brand-title">MANSOOR</span>
+          <span class="brand-sub">FURNITURE UDYOG</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-home-pill" onclick="returnToHomePage()">Home</a></li>
+        <li><a href="#categories" onclick="returnToHomePage()">Categories</a></li>
+        <li><a href="#feed">Products Feed</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="icon-btn" onclick="openCartModal()" aria-label="Buy List">
+        <i data-lucide="shopping-cart" style="width:18px;height:18px;"></i>
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ================= E-COMMERCE SEARCH BAR ================= -->
+  <div class="search-strip">
+    <div class="search-shell">
+      <i data-lucide="search" style="width:19px;height:19px;color:var(--gold-main);flex-shrink:0;"></i>
+      <input
+        type="text"
+        id="ecomSearchInput"
+        class="search-input"
+        placeholder="Search Double Beds, Sofa Sets, Dining Tables, Showcase, Dressing..."
+        oninput="handleLiveSearch(this.value)"
+      />
+      <button id="clearSearchBtn" class="search-clear-btn" onclick="clearLiveSearch()">Clear</button>
+    </div>
+  </div>
+
+  <!-- ================= MAIN HOME VIEW ================= -->
+  <div id="homePageView">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=80" alt="Mansoor Furniture Udyog" class="hero-bg-img">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <div class="hero-kicker">Saharsa, Bihar • Direct Workshop</div>
+          <h1 class="hero-title-main">MANSOOR</h1>
+          <div class="hero-title-sub">FURNITURE UDYOG</div>
+          <p class="hero-tagline">Making Your Dream Home Beautiful</p>
+          <div class="hero-btn-row">
+            <a href="#categories" class="btn-gold-pill">
+              Browse Categories <i data-lucide="arrow-right" style="width:17px;height:17px;"></i>
+            </a>
+            <a href="tel:+918292138464" class="btn-dark-pill">
+              <i data-lucide="phone-call" style="width:16px;height:16px;color:var(--gold-main);"></i> Call Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 CATEGORIES (CLICK OPENS FULL DEDICATED CATEGORY PAGE) -->
+    <section class="section-wrap" id="categories">
+      <div class="section-head">
+        <h2 class="section-title">Shop By Category</h2>
+      </div>
+
+      <div class="cat-grid">
+        <div class="cat-card" onclick="openCategoryPage('Double Beds')">
+          <div class="cat-img-box">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=80" alt="Double Beds">
+            <span class="cat-count" id="count-Double Beds">10 Items</span>
+          </div>
+          <div class="cat-footer">
+            <span class="cat-name">Double Beds</span>
+            <span class="cat-arrow"><i data-lucide="chevron-right" style="width:14px;height:14px;"></i></span>
+          </div>
+        </div>
+
+        <div class="cat-card" onclick="openCategoryPage('Sofa Sets')">
+          <div class="cat-img-box">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80" alt="Sofa Sets">
+            <span class="cat-count" id="count-Sofa Sets">10 Items</span>
+          </div>
+          <div class="cat-footer">
+            <span class="cat-name">Sofa Sets</span>
+            <span class="cat-arrow"><i data-lucide="chevron-right" style="width:14px;height:14px;"></i></span>
+          </div>
+        </div>
+
+        <div class="cat-card" onclick="openCategoryPage('Dining Tables')">
+          <div class="cat-img-box">
+            <img src="https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=600&q=80" alt="Dining Tables">
+            <span class="cat-count" id="count-Dining Tables">10 Items</span>
+          </div>
+          <div class="cat-footer">
+            <span class="cat-name">Dining Tables</span>
+            <span class="cat-arrow"><i data-lucide="chevron-right" style="width:14px;height:14px;"></i></span>
+          </div>
+        </div>
+
+        <div class="cat-card" onclick="openCategoryPage('Showcase')">
+          <div class="cat-img-box">
+            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=600&q=80" alt="Showcase">
+            <span class="cat-count" id="count-Showcase">10 Items</span>
+          </div>
+          <div class="cat-footer">
+            <span class="cat-name">Showcase</span>
+            <span class="cat-arrow"><i data-lucide="chevron-right" style="width:14px;height:14px;"></i></span>
+          </div>
+        </div>
+
+        <div class="cat-card" onclick="openCategoryPage('Dressing')">
+          <div class="cat-img-box">
+            <img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=600&q=80" alt="Dressing">
+            <span class="cat-count" id="count-Dressing">10 Items</span>
+          </div>
+          <div class="cat-footer">
+            <span class="cat-name">Dressing</span>
+            <span class="cat-arrow"><i data-lucide="chevron-right" style="width:14px;height:14px;"></i></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEARCH RESULTS -->
+    <section class="section-wrap" id="searchSection" style="display:none;">
+      <div class="section-head">
+        <h2 class="section-title" id="searchSectionTitle">Search Results</h2>
+      </div>
+      <div class="products-grid" id="searchProductsGrid"></div>
+    </section>
+
+    <!-- LEFT-TO-RIGHT PRODUCTS FEED -->
+    <section class="section-wrap" id="feed">
+      <div class="section-head">
+        <h2 class="section-title">Products Feed</h2>
+      </div>
+      <div class="feed-strip" id="productsFeedStrip"></div>
+    </section>
+  </div>
+
+  <!-- ================= FULL SEPARATE CATEGORY PAGE VIEW ================= -->
+  <section class="section-wrap" id="categoryPageView">
+    <div style="margin-bottom:14px;">
+      <button onclick="returnToHomePage()" class="btn-dark-pill">
+        <i data-lucide="arrow-left" style="width:16px;height:16px;"></i> Back to Home
+      </button>
+    </div>
+
+    <div class="cat-page-banner">
+      <div>
+        <div style="font-size:0.74rem; color:var(--gold-main); letter-spacing:2px; text-transform:uppercase; font-weight:700;">
+          Mansoor Furniture Udyog • Category Page
+        </div>
+        <h1 class="section-title" id="catPageTitle" style="margin-top:4px;">Double Beds</h1>
+        <p id="catPageDesc" style="color:var(--text-muted); font-size:0.9rem; margin-top:4px;">
+          Complete collection of handcrafted furniture with direct workshop pricing.
+        </p>
+        <div class="cat-page-meta">
+          <span id="catPageCountBadge">10 Products</span>
+          <span>Direct Workshop Rate</span>
+          <span>Custom Order Available</span>
+        </div>
+      </div>
+      <a href="https://wa.me/918292138464?text=Namaste%20Mansoor%20Furniture%20Udyog!" target="_blank" class="btn-gold-pill">
+        <i data-lucide="message-circle" style="width:17px;height:17px;"></i> Ask on WhatsApp
+      </a>
+    </div>
+
+    <div class="cat-switch-bar">
+      <button class="switch-pill" data-switch="Double Beds" onclick="openCategoryPage('Double Beds')">Double Beds</button>
+      <button class="switch-pill" data-switch="Sofa Sets" onclick="openCategoryPage('Sofa Sets')">Sofa Sets</button>
+      <button class="switch-pill" data-switch="Dining Tables" onclick="openCategoryPage('Dining Tables')">Dining Tables</button>
+      <button class="switch-pill" data-switch="Showcase" onclick="openCategoryPage('Showcase')">Showcase</button>
+      <button class="switch-pill" data-switch="Dressing" onclick="openCategoryPage('Dressing')">Dressing</button>
+    </div>
+
+    <div class="products-grid" id="categoryPageGrid"></div>
+  </section>
+
+  <!-- ================= ADDRESS, CALL, GOOGLE BUSINESS & INSTAGRAM ================= -->
+  <section class="section-wrap" id="contact">
+    <div class="contact-panel">
+      <div>
+        <h3 class="font-royal" style="font-size:1.25rem; color:var(--gold-light); margin-bottom:6px;">Mansoor Furniture Udyog</h3>
+        <p style="color:#e6dfd3; font-size:0.9rem;">
+          107 ward, no.28, Near, NH, Saharsa Basti Ward Number 31, Tiwari Tola, Saharsa, Bihar 852202
+        </p>
+        <p style="color:var(--gold-main); font-size:0.88rem; font-weight:700; margin-top:6px;">
+          Phone / WhatsApp: +91 82921 38464
+        </p>
+      </div>
+
+      <div class="action-links-row">
+        <a href="tel:+918292138464" class="link-pill-btn call">
+          <i data-lucide="phone-call" style="width:16px;height:16px;"></i> Call
+        </a>
+        <a href="https://wa.me/918292138464?text=Namaste%20Mansoor%20Furniture%20Udyog!" target="_blank" class="link-pill-btn wa">
+          <i data-lucide="message-circle" style="width:16px;height:16px;"></i> WhatsApp
+        </a>
+        <a href="https://share.google/aXCaBrERRn80HTweb" target="_blank" rel="noopener noreferrer" class="link-pill-btn">
+          <i data-lucide="map-pin" style="width:16px;height:16px;color:var(--gold-main);"></i> Google Business
+        </a>
+        <a href="https://www.instagram.com/mansoor_furniture_udyog?evlk=MTgxa3Y3dGlrMXJ2Yw==" target="_blank" rel="noopener noreferrer" class="link-pill-btn">
+          <i data-lucide="instagram" style="width:16px;height:16px;color:var(--gold-main);"></i> Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="font-royal" style="font-size:1.15rem; color:#fff; font-weight:800;">
+      MANSOOR <span class="gold-text">FURNITURE UDYOG</span>
+    </div>
+    <p style="margin-top:4px;">107 ward, no.28, Near, NH, Saharsa Basti Ward Number 31, Tiwari Tola, Saharsa, Bihar 852202</p>
+
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/mansoor_furniture_udyog?evlk=MTgxa3Y3dGlrMXJ2Yw==" target="_blank" rel="noopener noreferrer">
+        <i data-lucide="instagram" style="width:15px;height:15px;"></i> Instagram
+      </a>
+      <span>•</span>
+      <a href="https://share.google/aXCaBrERRn80HTweb" target="_blank" rel="noopener noreferrer">Google Business</a>
+      <span>•</span>
+      <a href="tel:+918292138464">+91 82921 38464</a>
+    </div>
+
+    <button onclick="openAdminModal()" class="admin-btn">
+      <i data-lucide="lock" style="width:14px;height:14px;"></i> Admin Panel
+    </button>
+  </footer>
+
+  <!-- ================= MOBILE BOTTOM BAR ================= -->
+  <div class="mobile-bar">
+    <a href="#home" class="m-btn" onclick="returnToHomePage()">
+      <i data-lucide="home" style="width:18px;height:18px;"></i>
+      <span>Home</span>
+    </a>
+    <a href="tel:+918292138464" class="m-btn">
+      <i data-lucide="phone" style="width:18px;height:18px;"></i>
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/918292138464?text=Namaste%20Mansoor%20Furniture%20Udyog!" target="_blank" class="m-btn primary">
+      <i data-lucide="message-circle" style="width:16px;height:16px;"></i>
+      <span>WhatsApp</span>
+    </a>
+    <button onclick="openCartModal()" class="m-btn">
+      <i data-lucide="shopping-bag" style="width:18px;height:18px;"></i>
+      <span>List (<span id="mCartCount">0</span>)</span>
+    </button>
+  </div>
+
+  <!-- ================= BUY LIST MODAL ================= -->
+  <div class="modal-bg" id="cartModal" onclick="if(event.target===this) closeCartModal()">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <strong class="font-royal" style="color:var(--gold-light);">Selected Furniture</strong>
+        <button onclick="closeCartModal()" class="icon-btn" style="width:32px;height:32px;"><i data-lucide="x" style="width:16px;height:16px;"></i></button>
+      </div>
+      <div id="cartItems" style="display:flex; flex-direction:column; gap:8px; margin-bottom:14px;"></div>
+      <div style="display:flex; justify-content:space-between; font-weight:700; margin-bottom:12px;">
+        <span>Total:</span>
+        <span id="cartTotal" style="color:var(--gold-main);">₹0</span>
+      </div>
+      <button onclick="sendCartOnWhatsApp()" class="btn-gold-pill" style="width:100%; justify-content:center;">
+        Send Order on WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- ================= ADMIN PANEL MODAL ================= -->
+  <div class="modal-bg" id="adminModal" onclick="if(event.target===this) closeAdminModal()">
+    <!-- Clean White Admin Login Card (Matching Screenshot, No BG Logo) -->
+    <div class="login-card-white" id="adminLoginCard">
+      <div style="text-align:center; margin-bottom:18px;">
+        <div style="font-size:1rem; font-weight:700; color:#881337;">Mansoor Furniture Udyog</div>
+        <h2 style="font-size:1.75rem; font-weight:800; color:#1c1917; margin-top:4px;">Admin Login</h2>
+        <p style="font-size:0.84rem; color:#57534e; margin-top:4px;">Sign in to manage products and update the website.</p>
+      </div>
+
+      <label class="login-label" for="adminIdInput">Admin ID</label>
+      <input type="text" id="adminIdInput" class="login-input" placeholder="Enter Admin ID" autocomplete="username" />
+
+      <label class="login-label" for="adminPin">Password</label>
+      <div style="position:relative;">
+        <input type="password" id="adminPin" class="login-input" style="padding-right:40px;" placeholder="Enter Password" autocomplete="current-password" />
+        <button type="button" onclick="togglePassVisibility()" style="position:absolute; right:11px; top:11px; background:none; border:none; color:#57534e; cursor:pointer;">
+          <i data-lucide="eye" id="eyeIcon" style="width:18px;height:18px;"></i>
+        </button>
+      </div>
+
+      <button type="button" onclick="loginAdmin()" class="login-submit-btn">Sign In</button>
+      <button type="button" onclick="closeAdminModal()" class="login-back-btn">← Back to website</button>
+    </div>
+
+    <!-- Dark-Gold Admin Management Panel (After Sign In) -->
+    <div class="modal-card" id="adminPanelBody" style="display:none;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; border-bottom:1px solid var(--gold-border); padding-bottom:10px;">
+        <div>
+          <strong class="font-royal" style="color:var(--gold-main);">Admin Panel</strong>
+          <div id="dbStatus" style="font-size:0.74rem; color:var(--text-muted);">Checking Firebase...</div>
+        </div>
+        <button onclick="closeAdminModal()" class="icon-btn" style="width:32px;height:32px;"><i data-lucide="x" style="width:16px;height:16px;"></i></button>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; background:#0b0906; padding:10px; border-radius:12px; border:1px solid var(--gold-border); margin-bottom:14px;">
+        <span style="font-size:0.82rem;">Products in DB: <strong id="adminCount" style="color:var(--gold-main);">0</strong></span>
+        <div style="display:flex; gap:6px;">
+          <button onclick="loadDefault50Items()" class="mini-btn" style="background:rgba(243,193,75,0.2); color:var(--gold-light);">Load 50 Defaults</button>
+          <button onclick="deleteAllProducts()" class="mini-btn" style="background:rgba(255,70,70,0.2); color:#ff8585;">Delete All</button>
+        </div>
+      </div>
+
+      <h4 id="formTitle" style="font-size:0.92rem; color:var(--gold-light); margin-bottom:8px;">Add / Edit Product</h4>
+      <input type="hidden" id="editKey" />
+
+      <select id="prodCat" class="form-input">
+        <option value="Double Beds">Double Beds</option>
+        <option value="Sofa Sets">Sofa Sets</option>
+        <option value="Dining Tables">Dining Tables</option>
+        <option value="Showcase">Showcase</option>
+        <option value="Dressing">Dressing</option>
+      </select>
+
+      <input type="text" id="prodName" class="form-input" placeholder="Product Name" />
+      <input type="number" id="prodPrice" class="form-input" placeholder="Price in ₹ (e.g. 25000)" />
+      <input type="text" id="prodDesc" class="form-input" placeholder="Short Details (Wood / Size / Finish)" />
+
+      <label style="display:flex; align-items:center; gap:8px; font-size:0.84rem; color:var(--gold-light); margin-bottom:10px; cursor:pointer;">
+        <input type="checkbox" id="prodInFeed" checked style="width:16px; height:16px; accent-color:#f3c14b;" />
+        <span>Show this product in Products Feed</span>
+      </label>
+
+      <div style="background:#0b0906; border:1px dashed var(--gold-border); border-radius:11px; padding:10px; margin-bottom:12px;">
+        <label style="display:block; font-size:0.8rem; color:var(--gold-light); margin-bottom:6px;">Upload Photo</label>
+        <input type="file" id="prodPhoto" accept="image/*" onchange="compressPhoto(event)" style="font-size:0.8rem; color:#ddd; width:100%;" />
+        <div id="photoBox" style="display:none; align-items:center; gap:10px; margin-top:8px;">
+          <img id="photoPreview" src="" alt="Preview" style="width:56px; height:56px; object-fit:cover; border-radius:8px; border:1px solid var(--gold-main);">
+          <span style="font-size:0.75rem; color:#9ce89c;">Photo ready!</span>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:8px;">
+        <button id="saveBtn" onclick="saveProduct()" class="btn-gold-pill" style="flex:1; justify-content:center;">
+          Save to Firebase
+        </button>
+        <button id="cancelBtn" onclick="clearForm()" class="mini-btn" style="display:none; background:#221c12; color:#fff;">
+          Cancel
+        </button>
+      </div>
+
+      <div style="margin-top:18px; border-top:1px solid rgba(243,193,75,0.2); padding-top:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <strong style="font-size:0.85rem; color:var(--gold-light);">Manage Products & Feed</strong>
+          <select id="adminCatFilter" onchange="renderAdminRows()" style="background:#090806; color:#fff; border:1px solid var(--gold-border); border-radius:8px; padding:4px 8px; font-size:0.78rem;">
+            <option value="Double Beds">Double Beds</option>
+            <option value="Sofa Sets">Sofa Sets</option>
+            <option value="Dining Tables">Dining Tables</option>
+            <option value="Showcase">Showcase</option>
+            <option value="Dressing">Dressing</option>
+          </select>
+        </div>
+        <div id="adminRows" style="max-height:220px; overflow-y:auto; display:flex; flex-direction:column; gap:7px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+
+    const WA_NUMBER = "918292138464";
+    const ADMIN_ID = "Mansooronly";
+    const ADMIN_PIN = "mansoor7722";
+    const DB_ROOT = "https://voice-note-b6903-default-rtdb.firebaseio.com/furniture_products";
+
+    const categoryDescriptions = {
+      "Double Beds": "King, Queen, hydraulic storage aur carved wooden double beds for bedrooms.",
+      "Sofa Sets": "Living room 5-seater, 7-seater, L-shape aur wooden sofa sets.",
+      "Dining Tables": "4-seater, 6-seater aur 8-seater wooden & marble dining sets.",
+      "Showcase": "Living room, crockery, mandir aur corner display showcases.",
+      "Dressing": "Full-length, vanity, sliding mirror aur wooden dressing tables."
+    };
+
+    const initialCatalog = [
+      // DOUBLE BEDS (10)
+      { key: "bed_01", category: "Double Beds", name: "Maharaja King Double Bed", price: 42500, inFeed: true, desc: "6x6.5 ft solid Sagwan double bed with hydraulic box storage.", img: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80" },
+      { key: "bed_02", category: "Double Beds", name: "Imperial Carved Teak Double Bed", price: 46000, inFeed: false, desc: "Carved wooden headboard with rich walnut polish.", img: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80" },
+      { key: "bed_03", category: "Double Beds", name: "Tufted Cushion Double Bed", price: 36500, inFeed: false, desc: "Soft cushioned backrest with spacious storage.", img: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80" },
+      { key: "bed_04", category: "Double Beds", name: "Sheesham Box Double Bed", price: 34000, inFeed: false, desc: "Durable Sheesham wood frame with 4-box storage.", img: "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=800&q=80" },
+      { key: "bed_05", category: "Double Beds", name: "Modern LED Double Bed", price: 39800, inFeed: false, desc: "Stylish headboard with warm LED lighting.", img: "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=800&q=80" },
+      { key: "bed_06", category: "Double Beds", name: "Classic Poster Double Bed", price: 49500, inFeed: false, desc: "Grand 4-pillar Sagwan wood double bed.", img: "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=800&q=80" },
+      { key: "bed_07", category: "Double Beds", name: "Minimalist Oak Double Bed", price: 29500, inFeed: false, desc: "Clean modern double bed with sturdy wood slats.", img: "https://images.unsplash.com/photo-1588046130717-0eb0c9a3ba15?auto=format&fit=crop&w=800&q=80" },
+      { key: "bed_08", category: "Double Beds", name: "Velvet Wingback Double Bed", price: 37200, inFeed: false, desc: "Tall wingback bed with smooth hydraulic lift.", img: "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80" },
+      { key: "bed_09", category: "Double Beds", name: "Bridal Royal Double Bed", price: 44900, inFeed: false, desc: "Glossy finish double bed for wedding bedroom sets.", img: "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=800&q=80" },
+      { key: "bed_10", category: "Double Beds", name: "Drawer Storage Double Bed", price: 33500, inFeed: false, desc: "Easy side drawers with seasoned wood build.", img: "https://images.unsplash.com/photo-1505693314120-0d443867891c?auto=format&fit=crop&w=800&q=80" },
+
+      // SOFA SETS (10)
+      { key: "sofa_01", category: "Sofa Sets", name: "Imperial 5-Seater Sofa Set", price: 34500, inFeed: true, desc: "3+1+1 luxury sofa set with high-density foam.", img: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80" },
+      { key: "sofa_02", category: "Sofa Sets", name: "Royal L-Shape Corner Sofa", price: 41000, inFeed: false, desc: "Spacious L-shape corner sofa for living room.", img: "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=80" },
+      { key: "sofa_03", category: "Sofa Sets", name: "Maharaja Teak 7-Seater Sofa", price: 54000, inFeed: false, desc: "Carved Sagwan wood 7-seater with rich cushions.", img: "https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=800&q=80" },
+      { key: "sofa_04", category: "Sofa Sets", name: "Velvet Tufted 5-Seater Sofa", price: 44500, inFeed: false, desc: "Soft velvet upholstery with strong hardwood frame.", img: "https://images.unsplash.com/photo-1550254478-ead40cc54513?auto=format&fit=crop&w=800&q=80" },
+      { key: "sofa_05", category: "Sofa Sets", name: "Modern 3+2 Fabric Sofa Set", price: 28900, inFeed: false, desc: "Comfortable fabric sofa set for everyday use.", img: "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=80" },
+      { key: "sofa_06", category: "Sofa Sets", name: "Tan Leatherette 5-Seater Sofa", price: 32000, inFeed: false, desc: "Easy-clean leatherette sofa for home & office.", img: "https://images.unsplash.com/photo-1512212621149-107ffe572d2f?auto=format&fit=crop&w=800&q=80" },
+      { key: "sofa_07", category: "Sofa Sets", name: "Sheesham Wooden Sofa Set", price: 31500, inFeed: false, desc: "Solid wood frame with removable seat cushions.", img: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80" },
+      { key: "sofa_08", category: "Sofa Sets", name: "Sofa-Cum-Bed Set", price: 26500, inFeed: false, desc: "Convertible sofa that opens into a double bed.", img: "https://images.unsplash.com/photo-1558211583-d26f610c1eb1?auto=format&fit=crop&w=800&q=80" },
+      { key: "sofa_09", category: "Sofa Sets", name: "Gold-Accent Drawing Sofa", price: 47800, inFeed: false, desc: "Premium cream sofa with gold-finish base.", img: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" },
+      { key: "sofa_10", category: "Sofa Sets", name: "U-Shape Family Lounge Sofa", price: 58000, inFeed: false, desc: "Large U-shape sofa set for big family halls.", img: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" },
+
+      // DINING TABLES (10)
+      { key: "dine_01", category: "Dining Tables", name: "6-Seater Sheesham Dining Set", price: 29500, inFeed: true, desc: "Solid Sheesham dining table with 6 chairs.", img: "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=800&q=80" },
+      { key: "dine_02", category: "Dining Tables", name: "Marble-Top 6-Seater Dining", price: 44000, inFeed: false, desc: "Luxury marble top dining table with 6 chairs.", img: "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=80" },
+      { key: "dine_03", category: "Dining Tables", name: "Compact 4-Seater Dining Set", price: 19800, inFeed: false, desc: "Neat 4-seater dining table for family homes.", img: "https://images.unsplash.com/photo-1615066390971-03e4e1c36ddf?auto=format&fit=crop&w=800&q=80" },
+      { key: "dine_04", category: "Dining Tables", name: "8-Seater Grand Dining Set", price: 52000, inFeed: false, desc: "Large 8-seater wooden dining table with chairs.", img: "https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=800&q=80" },
+      { key: "dine_05", category: "Dining Tables", name: "Glass-Top 6-Seater Dining", price: 27500, inFeed: false, desc: "Toughened glass top with sturdy wooden base.", img: "https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=800&q=80" },
+      { key: "dine_06", category: "Dining Tables", name: "Round 4-Seater Dining Table", price: 22500, inFeed: false, desc: "Round wooden dining table with 4 chairs.", img: "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=800&q=80" },
+      { key: "dine_07", category: "Dining Tables", name: "Bench 6-Seater Dining Set", price: 28000, inFeed: false, desc: "Dining table with 4 chairs and 1 matching bench.", img: "https://images.unsplash.com/photo-1604578762246-41134e37f9cc?auto=format&fit=crop&w=800&q=80" },
+      { key: "dine_08", category: "Dining Tables", name: "Carved Rosewood Dining Set", price: 46500, inFeed: false, desc: "Detailed wood carving with glossy finish.", img: "https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=800&q=80" },
+      { key: "dine_09", category: "Dining Tables", name: "Folding 4-Seater Dining Table", price: 17500, inFeed: false, desc: "Space-saving foldable dining table with storage.", img: "https://images.unsplash.com/photo-1565791380713-1756b9a05343?auto=format&fit=crop&w=800&q=80" },
+      { key: "dine_10", category: "Dining Tables", name: "White Quartz 6-Seater Dining", price: 49000, inFeed: false, desc: "Smooth white top with gold-tone frame & chairs.", img: "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=800&q=80" },
+
+      // SHOWCASE (10)
+      { key: "show_01", category: "Showcase", name: "Glass-Door Crockery Showcase", price: 24500, inFeed: true, desc: "Display glass shelves with lower storage cabinets.", img: "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80" },
+      { key: "show_02", category: "Showcase", name: "Living Room TV Showcase Unit", price: 28900, inFeed: false, desc: "Modern wall showcase with drawers & shelves.", img: "https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=800&q=80" },
+      { key: "show_03", category: "Showcase", name: "Corner Display Showcase", price: 14800, inFeed: false, desc: "Corner-fit showcase for decor & dinner sets.", img: "https://images.unsplash.com/photo-1594620302200-9a762244a156?auto=format&fit=crop&w=800&q=80" },
+      { key: "show_04", category: "Showcase", name: "Sheesham Bookshelf Showcase", price: 19500, inFeed: false, desc: "Open and closed shelves in natural wood polish.", img: "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?auto=format&fit=crop&w=800&q=80" },
+      { key: "show_05", category: "Showcase", name: "Wooden Mandir Showcase", price: 16200, inFeed: false, desc: "Carved wooden pooja showcase with drawer.", img: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80" },
+      { key: "show_06", category: "Showcase", name: "Fluted Glass Buffet Showcase", price: 26800, inFeed: false, desc: "Stylish fluted glass doors with storage space.", img: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=800&q=80" },
+      { key: "show_07", category: "Showcase", name: "3-Door Grand Showcase", price: 33500, inFeed: false, desc: "Wide 3-door display cabinet for crockery & decor.", img: "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=800&q=80" },
+      { key: "show_08", category: "Showcase", name: "Wall-Mount Display Showcase", price: 11500, inFeed: false, desc: "Compact wall-hung display cabinet.", img: "https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=800&q=80" },
+      { key: "show_09", category: "Showcase", name: "Carved Sagwan Curio Showcase", price: 31000, inFeed: false, desc: "Traditional carved wooden display showcase.", img: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80" },
+      { key: "show_10", category: "Showcase", name: "Hall Divider Showcase", price: 27400, inFeed: false, desc: "Room partition showcase for living & dining area.", img: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" },
+
+      // DRESSING (10)
+      { key: "dress_01", category: "Dressing", name: "Full-Length LED Dressing Table", price: 16500, inFeed: true, desc: "Full mirror dressing table with storage drawers.", img: "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=800&q=80" },
+      { key: "dress_02", category: "Dressing", name: "Hollywood Vanity Dressing Set", price: 19800, inFeed: false, desc: "Vanity mirror dressing table with stool & drawers.", img: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80" },
+      { key: "dress_03", category: "Dressing", name: "Sheesham Wooden Dressing Table", price: 14500, inFeed: false, desc: "Solid Sheesham dressing table with shelves.", img: "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80" },
+      { key: "dress_04", category: "Dressing", name: "Sliding Mirror Dressing Table", price: 17900, inFeed: false, desc: "Sliding full mirror with hidden storage behind.", img: "https://images.unsplash.com/photo-1588046130717-0eb0c9a3ba15?auto=format&fit=crop&w=800&q=80" },
+      { key: "dress_05", category: "Dressing", name: "Round Mirror Vanity Table", price: 18400, inFeed: false, desc: "Modern round mirror dressing with matching stool.", img: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" },
+      { key: "dress_06", category: "Dressing", name: "Wall-Mount Dressing Unit", price: 9800, inFeed: false, desc: "Space-saving wall dressing mirror with drawer.", img: "https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=800&q=80" },
+      { key: "dress_07", category: "Dressing", name: "Carved Sagwan Dressing Table", price: 21500, inFeed: false, desc: "Carved wooden mirror frame with matching stool.", img: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80" },
+      { key: "dress_08", category: "Dressing", name: "3-Fold Bridal Dressing Table", price: 22900, inFeed: false, desc: "3-panel mirror dressing table for bedroom.", img: "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=800&q=80" },
+      { key: "dress_09", category: "Dressing", name: "Walnut Drawer Dressing Table", price: 15800, inFeed: false, desc: "5-drawer chest dressing table with tall mirror.", img: "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=800&q=80" },
+      { key: "dress_10", category: "Dressing", name: "Corner Dressing Table", price: 13200, inFeed: false, desc: "Corner-fit dressing table with storage drawers.", img: "https://images.unsplash.com/photo-1594620302200-9a762244a156?auto=format&fit=crop&w=800&q=80" }
+    ];
+
+    let products = [...initialCatalog];
+    let currentPageCategory = "Double Beds";
+    let isCategoryPageOpen = false;
+    let cart = [];
+    let compressedImage = "";
+
+    function productCardHTML(p) {
+      const waText = encodeURIComponent(`Namaste Mansoor Furniture Udyog! Mujhe "${p.name}" (${p.category} - ₹${Number(p.price).toLocaleString("en-IN")}) ke baare mein jaankari chahiye.`);
+      return `
+        <div class="product-card">
+          <div class="prod-img-wrap">
+            <img src="${p.img}" alt="${p.name}" loading="lazy">
+          </div>
+          <div class="prod-body">
+            <span class="prod-cat">${p.category}</span>
+            <h3 class="prod-name">${p.name}</h3>
+            <p class="prod-desc">${p.desc}</p>
+            <div class="prod-bottom">
+              <div class="prod-price">₹${Number(p.price).toLocaleString("en-IN")}</div>
+              <div class="prod-actions">
+                <button class="btn-add" onclick="addToCart('${p.key}')">+ List</button>
+                <a class="btn-buy" href="https://wa.me/${WA_NUMBER}?text=${waText}" target="_blank">WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderProductsFeed() {
+      const strip = document.getElementById("productsFeedStrip");
+      if (!strip) return;
+      const flagged = products.filter(p => p.inFeed === true);
+      const feedItems = flagged.length > 0 ? flagged : products.slice(0, 8);
+
+      strip.innerHTML = feedItems.map(p => `
+        <div class="feed-rect" onclick="openCategoryPage('${p.category}')">
+          <img src="${p.img}" alt="${p.name}" loading="lazy">
+          <div class="feed-scrim"></div>
+          <div class="feed-info">
+            <div class="feed-title">${p.name}</div>
+            <div class="feed-price">₹${Number(p.price).toLocaleString("en-IN")}</div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    async function fetchProducts() {
+      const statusEl = document.getElementById("dbStatus");
+      try {
+        const res = await fetch(`${DB_ROOT}.json`);
+        if (!res.ok) throw new Error("Read failed");
+        const data = await res.json();
+
+        if (data && typeof data === "object") {
+          products = Object.entries(data).map(([key, item]) => ({
+            key,
+            category: item.category || "Double Beds",
+            name: item.name || "Furniture Item",
+            price: Number(item.price) || 0,
+            inFeed: item.inFeed === true,
+            desc: item.desc || "",
+            img: item.img || "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80"
+          }));
+          if (statusEl) statusEl.textContent = `Firebase Connected (${products.length} items)`;
+        } else {
+          products = [];
+          if (statusEl) statusEl.textContent = "Firebase Connected (0 items)";
+        }
+      } catch (e) {
+        if (statusEl) statusEl.textContent = "Firebase check needed";
+      }
+
+      refreshCounts();
+      renderProductsFeed();
+      if (isCategoryPageOpen) {
+        renderCategoryPage(currentPageCategory);
+      }
+      if (document.getElementById("adminPanelBody").style.display === "block") {
+        renderAdminRows();
+      }
+    }
+
+    function refreshCounts() {
+      const cats = ["Double Beds", "Sofa Sets", "Dining Tables", "Showcase", "Dressing"];
+      cats.forEach(c => {
+        const el = document.getElementById(`count-${c}`);
+        if (el) el.textContent = `${products.filter(p => p.category === c).length} Items`;
+      });
+      const adminCount = document.getElementById("adminCount");
+      if (adminCount) adminCount.textContent = products.length;
+    }
+
+    function openCategoryPage(cat) {
+      currentPageCategory = cat;
+      isCategoryPageOpen = true;
+
+      document.getElementById("homePageView").style.display = "none";
+      document.getElementById("categoryPageView").style.display = "block";
+      renderCategoryPage(cat);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function returnToHomePage() {
+      isCategoryPageOpen = false;
+      document.getElementById("categoryPageView").style.display = "none";
+      document.getElementById("homePageView").style.display = "block";
+    }
+
+    function renderCategoryPage(cat) {
+      const list = products.filter(p => p.category === cat);
+      document.getElementById("catPageTitle").textContent = cat;
+      document.getElementById("catPageDesc").textContent = categoryDescriptions[cat] || "";
+      document.getElementById("catPageCountBadge").textContent = `${list.length} Products`;
+
+      document.querySelectorAll(".switch-pill").forEach(pill => {
+        pill.classList.toggle("active", pill.dataset.switch === cat);
+      });
+
+      const grid = document.getElementById("categoryPageGrid");
+      grid.innerHTML = list.length
+        ? list.map(productCardHTML).join("")
+        : `<p style="color:var(--text-muted);">Is category mein abhi koi product nahi hai.</p>`;
+    }
+
+    function handleLiveSearch(val) {
+      const q = val.trim().toLowerCase();
+      const clearBtn = document.getElementById("clearSearchBtn");
+      clearBtn.classList.toggle("visible", q.length > 0);
+
+      const searchSection = document.getElementById("searchSection");
+      const searchGrid = document.getElementById("searchProductsGrid");
+      const searchTitle = document.getElementById("searchSectionTitle");
+
+      if (!q) {
+        searchSection.style.display = "none";
+        return;
+      }
+
+      if (isCategoryPageOpen) {
+        returnToHomePage();
+      }
+
+      const matches = products.filter(
+        p => p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q)
+      );
+
+      searchSection.style.display = "block";
+      searchTitle.textContent = `Search Results for "${val.trim()}" (${matches.length})`;
+      searchGrid.innerHTML = matches.length
+        ? matches.map(productCardHTML).join("")
+        : `<p style="color:var(--text-muted);">Koi matching furniture nahi mila.</p>`;
+    }
+
+    function clearLiveSearch() {
+      document.getElementById("ecomSearchInput").value = "";
+      handleLiveSearch("");
+    }
+
+    function addToCart(key) {
+      const found = products.find(p => p.key === key);
+      if (!found) return;
+      cart.push(found);
+      updateCart();
+      openCartModal();
+    }
+
+    function removeFromCart(idx) {
+      cart.splice(idx, 1);
+      updateCart();
+    }
+
+    function updateCart() {
+      document.getElementById("cartCount").textContent = cart.length;
+      document.getElementById("mCartCount").textContent = cart.length;
+      const box = document.getElementById("cartItems");
+      const totalEl = document.getElementById("cartTotal");
+
+      if (cart.length === 0) {
+        box.innerHTML = `<p style="color:var(--text-muted); font-size:0.88rem;">Koi item select nahi hai.</p>`;
+        totalEl.textContent = "₹0";
+        return;
+      }
+
+      let sum = 0;
+      box.innerHTML = cart.map((item, i) => {
+        sum += Number(item.price);
+        return `
+          <div style="display:flex; justify-content:space-between; align-items:center; background:#0b0906; padding:9px 11px; border-radius:10px; border:1px solid rgba(243,193,75,0.2);">
+            <div>
+              <div style="font-weight:700; font-size:0.88rem;">${item.name}</div>
+              <div style="color:var(--gold-main); font-size:0.78rem;">₹${Number(item.price).toLocaleString("en-IN")}</div>
+            </div>
+            <button onclick="removeFromCart(${i})" style="background:none; border:none; color:#ff7777; cursor:pointer; font-size:0.8rem;">Remove</button>
+          </div>
+        `;
+      }).join("");
+      totalEl.textContent = "₹" + sum.toLocaleString("en-IN");
+    }
+
+    function openCartModal() { document.getElementById("cartModal").classList.add("open"); }
+    function closeCartModal() { document.getElementById("cartModal").classList.remove("open"); }
+
+    function sendCartOnWhatsApp() {
+      if (cart.length === 0) return;
+      const lines = cart.map((item, i) => `${i + 1}. ${item.name} - ₹${Number(item.price).toLocaleString("en-IN")}`).join("\n");
+      const text = `Namaste Mansoor Furniture Udyog!\nMujhe in items ka order/details chahiye:\n\n${lines}`;
+      window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, "_blank");
+    }
+
+    function openAdminModal() { document.getElementById("adminModal").classList.add("open"); }
+    function closeAdminModal() { document.getElementById("adminModal").classList.remove("open"); }
+
+    function togglePassVisibility() {
+      const inp = document.getElementById("adminPin");
+      inp.type = inp.type === "password" ? "text" : "password";
+    }
+
+    function loginAdmin() {
+      const idVal = document.getElementById("adminIdInput").value.trim();
+      const pinVal = document.getElementById("adminPin").value.trim();
+
+      if (idVal === ADMIN_ID && pinVal === ADMIN_PIN) {
+        document.getElementById("adminLoginCard").style.display = "none";
+        document.getElementById("adminPanelBody").style.display = "block";
+        document.getElementById("adminCatFilter").value = currentPageCategory;
+        renderAdminRows();
+      } else {
+        alert("Invalid Admin ID or Password.");
+      }
+    }
+
+    function compressPhoto(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement("canvas");
+          const maxW = 600;
+          const scale = img.width > maxW ? maxW / img.width : 1;
+          canvas.width = Math.round(img.width * scale);
+          canvas.height = Math.round(img.height * scale);
+          const ctx = canvas.getContext("2d");
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          compressedImage = canvas.toDataURL("image/jpeg", 0.65);
+          document.getElementById("photoPreview").src = compressedImage;
+          document.getElementById("photoBox").style.display = "flex";
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    async function loadDefault50Items() {
+      if (!confirm("Kya 50 default items Firebase mein load karne hain?")) return;
+      const mapObj = {};
+      initialCatalog.forEach(item => {
+        mapObj[item.key] = {
+          category: item.category,
+          name: item.name,
+          price: item.price,
+          inFeed: item.inFeed === true,
+          desc: item.desc,
+          img: item.img
+        };
+      });
+
+      const res = await fetch(`${DB_ROOT}.json`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(mapObj)
+      });
+
+      if (res.ok) {
+        alert("50 items Firebase mein save ho gaye!");
+        await fetchProducts();
+      } else {
+        alert("Save failed! Firebase Realtime Database Rules check karein.");
+      }
+    }
+
+    async function deleteAllProducts() {
+      if (!confirm("Kya aap Firebase ke saare products delete karna chahte hain?")) return;
+      const res = await fetch(`${DB_ROOT}.json`, { method: "DELETE" });
+      if (res.ok) {
+        alert("Saare products delete ho gaye!");
+        clearForm();
+        await fetchProducts();
+      } else {
+        alert("Delete failed!");
+      }
+    }
+
+    async function saveProduct() {
+      const existingKey = document.getElementById("editKey").value.trim();
+      const category = document.getElementById("prodCat").value;
+      const name = document.getElementById("prodName").value.trim();
+      const price = Number(document.getElementById("prodPrice").value);
+      const inFeed = document.getElementById("prodInFeed").checked;
+      const desc = document.getElementById("prodDesc").value.trim() || "Premium furniture by Mansoor Furniture Udyog.";
+
+      if (!name || !price) {
+        alert("Product Name aur Price dono dalein.");
+        return;
+      }
+
+      const oldItem = existingKey ? products.find(p => p.key === existingKey) : null;
+      const img = compressedImage
+        || (oldItem ? oldItem.img : "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80");
+
+      const itemKey = existingKey || ("item_" + Date.now());
+      const payload = { category, name, price, inFeed, desc, img };
+
+      const res = await fetch(`${DB_ROOT}/${itemKey}.json`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+
+      if (res.ok) {
+        alert(existingKey ? "Product update ho gaya!" : "Naya product save ho gaya!");
+        clearForm();
+        await fetchProducts();
+        openCategoryPage(category);
+      } else {
+        alert("Save nahi ho paya! Firebase Realtime Database Rules check karein.");
+      }
+    }
+
+    async function toggleFeedItem(key) {
+      const item = products.find(p => p.key === key);
+      if (!item) return;
+      const nextFeedState = !item.inFeed;
+      const payload = {
+        category: item.category,
+        name: item.name,
+        price: Number(item.price),
+        inFeed: nextFeedState,
+        desc: item.desc,
+        img: item.img
+      };
+
+      const res = await fetch(`${DB_ROOT}/${key}.json`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+
+      if (res.ok) {
+        await fetchProducts();
+      } else {
+        alert("Feed update failed!");
+      }
+    }
+
+    function editItem(key) {
+      const item = products.find(p => p.key === key);
+      if (!item) return;
+      document.getElementById("editKey").value = item.key;
+      document.getElementById("formTitle").textContent = "Edit Product (Price, Feed & Photo)";
+      document.getElementById("saveBtn").textContent = "Update Product";
+      document.getElementById("cancelBtn").style.display = "inline-block";
+
+      document.getElementById("prodCat").value = item.category;
+      document.getElementById("prodName").value = item.name;
+      document.getElementById("prodPrice").value = item.price;
+      document.getElementById("prodDesc").value = item.desc;
+      document.getElementById("prodInFeed").checked = item.inFeed === true;
+
+      compressedImage = "";
+      document.getElementById("photoPreview").src = item.img;
+      document.getElementById("photoBox").style.display = "flex";
+    }
+
+    async function deleteSingleItem(key) {
+      if (!confirm("Is product ko delete karna hai?")) return;
+      const res = await fetch(`${DB_ROOT}/${key}.json`, { method: "DELETE" });
+      if (res.ok) {
+        await fetchProducts();
+      } else {
+        alert("Delete failed!");
+      }
+    }
+
+    function clearForm() {
+      document.getElementById("editKey").value = "";
+      document.getElementById("formTitle").textContent = "Add / Edit Product";
+      document.getElementById("saveBtn").textContent = "Save to Firebase";
+      document.getElementById("cancelBtn").style.display = "none";
+      document.getElementById("prodName").value = "";
+      document.getElementById("prodPrice").value = "";
+      document.getElementById("prodDesc").value = "";
+      document.getElementById("prodInFeed").checked = true;
+      document.getElementById("prodPhoto").value = "";
+      compressedImage = "";
+      document.getElementById("photoBox").style.display = "none";
+    }
+
+    function renderAdminRows() {
+      const cat = document.getElementById("adminCatFilter").value;
+      const rows = products.filter(p => p.category === cat);
+      const wrap = document.getElementById("adminRows");
+
+      if (rows.length === 0) {
+        wrap.innerHTML = `<p style="color:var(--text-muted); font-size:0.8rem;">Is category mein koi product nahi hai.</p>`;
+        return;
+      }
+
+      wrap.innerHTML = rows.map(p => `
+        <div class="admin-row">
+          <div style="display:flex; align-items:center; gap:8px; min-width:0;">
+            <img src="${p.img}" style="width:40px; height:40px; border-radius:7px; object-fit:cover; flex-shrink:0;">
+            <div style="min-width:0;">
+              <div style="font-weight:700; font-size:0.82rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${p.name}</div>
+              <div style="color:var(--gold-main); font-size:0.76rem;">₹${Number(p.price).toLocaleString("en-IN")} ${p.inFeed ? "• In Feed" : ""}</div>
+            </div>
+          </div>
+          <div style="display:flex; gap:5px; flex-shrink:0;">
+            <button onclick="toggleFeedItem('${p.key}')" class="mini-btn" style="background:${p.inFeed ? 'rgba(243,193,75,0.25)' : 'rgba(255,255,255,0.08)'}; color:${p.inFeed ? '#ffe28a' : '#ccc'};">${p.inFeed ? 'Feed ✓' : '+ Feed'}</button>
+            <button onclick="editItem('${p.key}')" class="mini-btn" style="background:rgba(243,193,75,0.2); color:var(--gold-light);">Edit</button>
+            <button onclick="deleteSingleItem('${p.key}')" class="mini-btn" style="background:rgba(255,70,70,0.2); color:#ff8585;">Del</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    refreshCounts();
+    renderProductsFeed();
+    updateCart();
+    fetchProducts();
+  </script>
+</body>
+</html>
